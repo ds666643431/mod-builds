@@ -9,8 +9,6 @@
 # Then packaging/android/build-server.txt in starling-client/starling (branch starling) says the
 # address wrangler printed, and every Starling since 0.8.0 compiles here.
 # A fork's own service names its repository here (README.md, "Your own build service"):
-# [vars]
-# REPO = "you/mod-builds"
 name = "starling-compile-ds666643431"
 main = "src/index.js"
 compatibility_date = "2025-06-01"
@@ -19,3 +17,6 @@ workers_dev = true
 # clean.yml every hour (src/index.js `scheduled`): GitHub's own schedule skips hours.
 [triggers]
 crons = ["47 * * * *"]
+
+[vars]
+REPO = "ds666643431/mod-builds"
